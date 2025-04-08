@@ -22,32 +22,40 @@
 
 > Figure 1; Computer Running Arduino
 
-![image](https://github.com/user-attachments/assets/dbe200ee-5048-4493-915a-0dc5402b85dc)
 
-> Figure 2; Materials from RedBoard and Ultrasonic Sensor from SparkFun Inventor's Kit
+
+> Figure 2; Fully assembled Motor Car
 
 
 # Test Procedures
 This section deals with the method for obtaining your results. Make sure to be clear and concise such that a student next year can replicate the laboratory. How did you test the system to get your results.
 
 
-### Part 1:
+### Part 1: PID Use
+
+In this section, you will make modifications to your Arduino sketch to implement a PID control using the distance measurement from the ultrasonic sensor.
 
 ### Step 1
-Connect the ultrasonic sensor HC-SR04 as shown in Figure 5.
+Open the Library Manager (Tools>ManageLibraries) and search for PID_V2. Install the latest library by Brett Beauregard.
 
 
-
-> Figure _;
+> Figure _; 
  
 
 
 
 > Figure _;
 
-### Step 2
-Connect the RedBoard to the computer and start the Arduino IDE on the computer.
 
+### Step 2
+Open your Robot Sketch and modify it according to the following steps.
+
+* a) Include the library (#include <PID_V2.h>).
+* b) Define the setpoint, measurement, output, Kp, Ki, and Kd variables as type double.
+* c) Before the setup function, create the PID instance: PID myPID(&measurement, &output, &setpoint, Kp, Ki, Kd, DIRECT); The measurement, output, and setpoint have an ampersand (&) before them because these variables are pointers.
+* d) Within the setup function, initialize the PID as follows: myPID.SetTunings(Kp, Ki, Kd); myPID.SetMode(AUTOMATIC);
+* e) Within the loop function, run the PID after obtaining the distance: myPID.Compute(); This line will compute the output of the PID according to the tuning and inputs and write the output to its pointer.
+* f) Write the setpoint, measurement, and output values to the serial port to verify the operation and verify your code is running correctly.
 
 ### Step 3
 Program an algorithm to read the distance from the sensor and send the value over serial communications.
