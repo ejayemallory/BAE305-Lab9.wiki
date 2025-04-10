@@ -9,22 +9,32 @@ Emily
 
 
 # Materials
-- A Computer running Arduino IDE, and Chrome Browser.
-- SparkFun Inventor’s kit
-- RedBoard
-- Ultrasonic sensor
-- Two motors
-- Motor Driver
-- Battery pack
+• A Computer running Arduino IDE, and Chrome Browser. 
+
+• SparkFun Inventor’s kit 
+
+* RedBoard 
+
+* Ultrasonic sensor 
+
+* Two motors 
+
+* Motor Driver 
+
+* Battery pack 
+
+![image](https://github.com/user-attachments/assets/63e056bf-2ae1-460f-bbff-4db061ddb43e)
+
+> Picture 1; Spark's Kit
 
 
 ![image](https://github.com/user-attachments/assets/312c3fe0-8d45-48af-a356-f7febf87c822)
 
-> Figure 1; Computer Running Arduino
+> Picture 2; Computer Running Arduino
 
 
 
-> Figure 2; Fully assembled Motor Car
+> Picture 3; Fully assembled Motor Car
 
 
 # Test Procedures
@@ -33,10 +43,10 @@ This section deals with the method for obtaining your results. Make sure to be c
 
 ### Part 1: PID Use
 
-In this section, you will make modifications to your Arduino sketch to implement a PID control using the distance measurement from the ultrasonic sensor.
+In this section, you will make modifications to your Arduino sketch to implement a PID control using the distance measurement from the ultrasonic sensor
 
 ### Step 1
-Open the Library Manager (Tools>ManageLibraries) and search for PID_V2. Install the latest library by Brett Beauregard.
+Open the Library Manager (Tools>ManageLibraries) and search for PID_V2. Install the latest library by Brett Beauregard
 
 
 > Figure _; 
@@ -604,6 +614,10 @@ void leftMotor(int motorSpeed_two)                        //function for driving
 ```
 
 > Code 2: Code with map function implemented. Many parts were commented out, including parts from the original code to move the car with commands in the serial monitor, since they are not necessary for this Lab, as the car will just move forward on it's own until an obstacle is detected.
+
+### Discussion of Results
+
+The results of Lab 9 consists of two different code adjustments due to not only adjusting the code to intertwine the PID controller and the Ultrasonic sensor, but also to make sure the car moves not according to the forward, backwards, right and left commands from the prior lab. We changed this by commenting out those specific directions, and by mapping the motor speed and putting this in the setup for the right and left motors. 
 
 # Discussion
 
