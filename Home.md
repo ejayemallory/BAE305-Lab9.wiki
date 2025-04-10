@@ -1,6 +1,6 @@
 # Laboratory Report for Lab 9 of BAE305 Spring 2025
 # Lab 9 – Take Control: The PID Feedback Controller 
-* By: Emily Mallory & Chloe Osborne
+*By: Emily Mallory & Chloe Osborne*
 
 **Submitted 4/09/2025**
 
