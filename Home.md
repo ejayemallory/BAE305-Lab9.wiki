@@ -607,7 +607,7 @@ void leftMotor(int motorSpeed_two)                        //function for driving
 
 ![image](https://github.com/user-attachments/assets/10f74f88-dad8-4b40-8a03-3c495bd8c431)
 
-> Figure 3; Car stopping when approaching an object.
+> Picture 4; Car stopping when approaching an object.
 
 ### Discussion of Results
 
