@@ -5,7 +5,11 @@
 **Submitted 4/09/2025**
 
 # Introduction/Summary
-Emily
+In this lab, you will implement a proportional-integral-derivative (PID) controller to maintain a robot car at a set distance from an object using an ultrasonic distance sensor and motor drivers. The control logic will be programmed on an Arduino microcontroller, allowing the robot to adjust its position based on real-time distance measurements. The PID controller works by continuously calculating an error value as the difference between a desired setpoint and a measured process variable. The controller applies corrective adjustments based on proportional (P), integral (I), and derivative (D) terms.
+
+In this lab, we utilized the PID_v2 library for Arduino to implement and make a PID loop. The ultimate objective is to program the robot to either hold a fixed distance from a stationary wall or follow along the wall while maintaining that distance. Through this hands-on activity, we gained a deeper understanding of closed-loop control systems and how to apply them in a real-world robotic application.
+
+
 
 
 # Materials
@@ -23,6 +27,7 @@ Emily
 > Figure 1; Computer Running Arduino
 
 
+![image](https://github.com/user-attachments/assets/67dba0c6-6296-4ff4-8380-4a0f89d2c489)
 
 > Figure 2; Fully assembled Motor Car
 
@@ -37,14 +42,7 @@ In this section, you will make modifications to your Arduino sketch to implement
 
 ### Step 1
 Open the Library Manager (Tools>ManageLibraries) and search for PID_V2. Install the latest library by Brett Beauregard.
-
-
-> Figure _; 
  
-
-
-
-> Figure _;
 
 
 ### Step 2
@@ -64,14 +62,6 @@ Open your Robot Sketch and modify it according to the following steps.
 In this section, we will implement the PID controller into the robot movement so if there us an object in front, the robot will move forward or backward to maintain the desired distance
 
 ### Step 1: Write a function to indicate the robot to move back or forward depending on the measured distance by implementing a function that obtains this output and moves forward or backward with a fast or slow speed. This is obtained by using a map function.
-
-
-> Figure __; 
-
-
-
-
-> Figure __;
 
 
 
@@ -606,8 +596,9 @@ void leftMotor(int motorSpeed_two)                        //function for driving
 > Code 2: Code with map function implemented. Many parts were commented out, including parts from the original code to move the car with commands in the serial monitor, since they are not necessary for this Lab, as the car will just move forward on it's own until an obstacle is detected.
 
 
+![image](https://github.com/user-attachments/assets/c197b3c9-9fbf-4011-b0b6-f0848dcb1687)
 
-
+> Figure 3; Motor Car approaching an object.
 
 # Discussion
 
